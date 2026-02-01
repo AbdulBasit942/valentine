@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Be My Valentine ❤️</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-pink-400 to-rose-500">
+
+  <div class="bg-white rounded-3xl shadow-2xl p-10 max-w-md text-center">
+    <h1 class="text-3xl font-bold text-rose-500 mb-4">
+      Hey You ❤️
+    </h1>
+
+    <p class="text-gray-700 text-lg mb-6">
+      From the moment I met you, my days got brighter and my smiles got wider.
+      So I have one important question for you…
+    </p>
+
+    <h2 class="text-2xl font-semibold mb-6">
+      Will you be my Valentine? 💘
+    </h2>
+
+    <div class="relative h-32">
+      <button
+        id="yes"
+        onclick="sayYes()"
+        class="absolute left-1/2 -translate-x-1/2 bg-rose-500 hover:bg-rose-600 text-white px-6 py-3 rounded-full text-lg shadow-lg transition"
+      >
+        Yes 💖
+      </button>
+
+      <button
+        id="no"
+        class="absolute bg-gray-300 text-gray-700 px-6 py-3 rounded-full text-lg shadow-md"
+        style="left: 20%; top: 70px;"
+      >
+        No 🙃
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 250;
+      const y = Math.random() * 80;
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    function sayYes() {
+      document.body.innerHTML = `
+        <div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-pink-500 to-rose-600">
+          <h1 class="text-white text-4xl font-bold text-center">
+            Yayyyy!!! 💕🥰<br/>
+            You wan say No before..God save you..I Love you Nabanita ❤️
+          </h1>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
